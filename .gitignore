@@ -14,12 +14,11 @@ legacy/
 queue_machines/
 tests/
 
-figs/
 config/
 assets/
 .v*/
 .c*/
 
 *.sh
-*.py
+/*.py
 
